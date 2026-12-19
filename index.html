@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio cá nhân</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header id="dau-trang">
+        <h1>Nguyễn Thị Yến Nhi</h1>
+        <button id="menu-button" type="button">Menu</button>
+        <nav id="menu">
+            <a href="#trang-chu">Trang chủ</a>
+            <a href="#gioi-thieu">Giới thiệu</a>
+            <a href="#ky-nang">Kỹ năng</a>
+            <a href="#du-an">Dự án</a>
+            <a href="#lien-he">Liên hệ</a>
+        </nav>
+        <a href="cv.pdf" download>Tải CV</a>
+        <button id="doi-giao-dien" type="button">Sáng / Tối</button>
+    </header>
+    <main>
+        <!-- TRANG CHU -->
+        <section id="trang-chu">
+            <h2>Xin chào, tôi là Nguyễn Thị Yến Nhi</h2>
+            <h3>Sinh viên Công nghệ thông tin</h3>
+            <p>
+                Tôi là sinh viên Công nghệ thông tin yêu thích lập trình
+                và thiết kế website. Tôi đang học HTML, CSS, JavaScript
+                và C++. Tôi mong muốn phát triển kỹ năng chuyên môn,
+                tích lũy kinh nghiệm qua các dự án và trở thành
+                lập trình viên Frontend trong tương lai.
+            </p>
+            <img src="anhthe.jpg.jpg" alt="Ảnh đại diện">
+            <p>
+                <a href="#du-an">Xem dự án</a>
+                <a href="#lien-he">Liên hệ</a>
+            </p>
+        </section>
+        <!-- GIOI THIEU -->
+        <section id="gioi-thieu">
+            <h2>Giới thiệu bản thân</h2>
+            <p>
+                Tôi hiện đang theo học ngành Công nghệ thông tin.
+                Trong quá trình học, tôi được tiếp cận với các kiến thức
+                lập trình, thiết kế website và cấu trúc dữ liệu.
+                Tôi yêu thích việc xây dựng các sản phẩm đơn giản,
+                có giao diện rõ ràng và dễ sử dụng.
+                Tôi luôn cố gắng hoàn thành nhiệm vụ được giao,
+                học hỏi kiến thức mới và cải thiện kỹ năng của bản thân.
+                Trong thời gian tới, tôi muốn nâng cao khả năng lập trình
+                Frontend và tham gia các dự án thực tế.
+            </p>
+            <h3>Học vấn</h3>
+            <p>Trường: TRƯỜNG ĐẠI HỌC SƯ PHẠM KỸ THUẬT- ĐẠI HỌC ĐÀ NẴNG</p>
+            <p>Ngành học: Công nghệ thông tin</p>
+            <p>Thời gian: 2024 - 2028</p>
+            <h3>Điểm mạnh</h3>
+            <ul>
+                <li>Chủ động học hỏi kiến thức mới.</li>
+                <li>Có trách nhiệm với công việc được giao.</li>
+                <li>Kiên trì tìm cách giải quyết vấn đề.</li>
+            </ul>
+            <h3>Mục tiêu nghề nghiệp</h3>
+            <p>
+                Trong ngắn hạn, tôi muốn hoàn thiện kiến thức HTML,
+                CSS, JavaScript và xây dựng các website hoàn chỉnh.
+            </p>
+            <a href="cv.pdf" download>Tải CV dạng PDF</a>
+        </section>
+        <!-- KY NANG -->
+        <section id="ky-nang">
+            <h2>Kỹ năng</h2>
+            <h3>Kỹ năng chuyên môn</h3>
+            <ul>
+                <li>HTML - Cơ bản, xây dựng cấu trúc trang web.</li>
+                <li>CSS - Cơ bản, định dạng giao diện.</li>
+                <li>JavaScript - Cơ bản, xử lý tương tác.</li>
+                <li>C++ - Cơ bản, lập trình và giải thuật.</li>
+            </ul>
+            <h3>Kỹ năng bổ trợ</h3>
+            <ul>
+                <li>Làm việc nhóm - Có thể phối hợp làm bài tập nhóm.</li>
+                <li>Thuyết trình - Trình bày nội dung bài tập.</li>
+                <li>Quản lý thời gian - Lập kế hoạch hoàn thành bài học.</li>
+            </ul>
+        </section>
+        <!-- DU AN -->
+        <section id="du-an">
+            <h2>Dự án cá nhân</h2>
+            <p>Chọn nhóm dự án:</p>
+            <button class="loc-du-an" data-loai="all">Tất cả</button>
+            <button class="loc-du-an" data-loai="website">Website</button>
+            <button class="loc-du-an" data-loai="application">Ứng dụng</button>
+            <div id="danh-sach-du-an">
+                <article class="du-an" data-loai="website">
+                    <h3>Website Portfolio</h3>
+                    <img src="portfolio.jpg"
+                         alt="Ảnh minh họa website Portfolio"
+                         width="250">
+                    <p>Website giới thiệu bản thân, kỹ năng và dự án.</p>
+                    <p>Công nghệ: HTML, CSS, JavaScript.</p>
+                    <p>Vai trò: Thiết kế giao diện và viết mã nguồn.</p>
+                    <a href="https://github.com/" target="_blank" rel="noopener">
+                        Xem mã nguồn
+                    </a>
+                    <button class="xem-chi-tiet" data-du-an="0">
+                        Xem chi tiết
+                    </button>
+                </article>
+                <article class="du-an" data-loai="application">
+                    <h3>Quản lý sinh viên</h3>
+                    <img src="images/project2.jpg"
+                         alt="Ảnh minh họa chương trình quản lý sinh viên"
+                         width="250">
+                    <p>Chương trình quản lý thông tin sinh viên.</p>
+                    <p>Công nghệ: C++.</p>
+                    <p>Vai trò: Xây dựng chương trình và xử lý dữ liệu.</p>
+                    <a href="https://github.com/" target="_blank" rel="noopener">
+                        Xem mã nguồn
+                    </a>
+                    <button class="xem-chi-tiet" data-du-an="1">
+                        Xem chi tiết
+                    </button>
+                </article>
+                <article class="du-an" data-loai="website">
+                    <h3>Website bán hàng</h3>
+                    <img src="images/project3.jpg"
+                         alt="Ảnh minh họa website bán hàng"
+                         width="250">
+                    <p>Giao diện website giới thiệu sản phẩm và bán hàng.</p>
+                    <p>Công nghệ: HTML, CSS, JavaScript.</p>
+                    <p>Vai trò: Thiết kế trang và xây dựng giao diện.</p>
+                    <a href="https://github.com/" target="_blank" rel="noopener">
+                        Xem mã nguồn
+                    </a>
+                    <button class="xem-chi-tiet" data-du-an="2">
+                        Xem chi tiết
+                    </button>
+                </article>
+            </div>
+            <dialog id="hop-thoai">
+                <h3 id="ten-chi-tiet"></h3>
+                <p id="noi-dung-chi-tiet"></p>
+                <button id="dong-hop-thoai">Đóng</button>
+            </dialog>
+        </section>
+        <!-- HOC VAN VA HOAT DONG -->
+        <section id="hoat-dong">
+            <h2>Học vấn và hoạt động</h2>
+            <article>
+                <h3>2025 - Bắt đầu học đại học</h3>
+                <p>Học ngành Công nghệ thông tin và làm quen với lập trình.</p>
+            </article>
+            <article>
+                <h3>2025 - Học lập trình cơ bản </h3>
+                <p>Thực hành cấu trúc dữ liệu và giải thuật qua bài tập học phần.</p>
+            </article>
+            <article>
+                <h3>2026 - Xây dựng website</h3>
+                <p>Thực hiện các bài tập thiết kế web bằng HTML, CSS và JavaScript.</p>
+            </article>
+        </section>
+        <!-- LIEN HE-->
+        <section id="lien-he">
+            <h2>Liên hệ</h2>
+            <p>Email: nhiy06@gmail.com</p>
+            <p>
+                GitHub:
+                <a href="https://github.com/" target="_blank" rel="noopener">
+                    Hồ sơ GitHub
+                </a>
+            </p>
+            <p>
+                LinkedIn:
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener">
+                    Hồ sơ LinkedIn
+                </a>
+            </p>
+            <h3>Gửi thông tin liên hệ</h3>
+            <form id="form-lien-he">
+
+                <label for="hoten">Họ và tên:</label>
+                <input type="text" id="hoten" name="hoten">
+                <p class="loi" id="loi-hoten"></p>
+
+                <label for="email">Email:</label>
+                <input type="text" id="email" name="email">
+                <p class="loi" id="loi-email"></p>
+
+                <label for="chude">Chủ đề:</label>
+                <input type="text" id="chude" name="chude">
+                <p class="loi" id="loi-chude"></p>
+
+                <label for="noidung">Nội dung:</label>
+                <textarea id="noidung" name="noidung"></textarea>
+                <p class="loi" id="loi-noidung"></p>
+
+                <button type="submit">Gửi thông tin</button>
+
+                <p id="thong-bao"></p>
+            </form>
+        </section>
+    </main>
+    <!-- FOOTER -->
+    <footer>
+        <p>Nguyễn Thị Yến Nhi - <span id="nam"></span></p>
+        <p>
+            <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+            |
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+        </p>
+        <button id="ve-dau-trang">Về đầu trang</button>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
